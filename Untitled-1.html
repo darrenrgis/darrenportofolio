@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio - Darren HOUNSOU</title>
+  <style>
+    /* --- Général --- */
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: #0f0f0f;
+      color: #f0f0f0;
+      margin: 0;
+      padding: 0;
+      scroll-behavior: smooth;
+    }
+    a { text-decoration: none; }
+    img { max-width: 100%; display: block; }
+
+    /* --- Header --- */
+    header {
+      background-color: #1a1a1a;
+      padding: 60px 20px;
+      text-align: center;
+    }
+    header img {
+      width: 100px;
+      margin-bottom: 20px;
+    }
+    header h1 {
+      font-size: 3em;
+      margin: 0;
+      color: #00d8ff;
+    }
+    header p {
+      font-size: 1.2em;
+      color: #aaaaaa;
+      margin-top: 10px;
+    }
+    .btn-cv {
+      display: inline-block;
+      margin-top: 20px;
+      padding: 12px 25px;
+      background-color: #00d8ff;
+      color: #0f0f0f;
+      border-radius: 10px;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+    .btn-cv:hover {
+      background-color: #0091aa;
+      color: #fff;
+    }
+
+    /* --- Navigation --- */
+    nav {
+      display: flex;
+      justify-content: center;
+      background-color: #111;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+    nav a {
+      color: #f0f0f0;
+      margin: 0 20px;
+      padding: 15px 0;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+    nav a:hover {
+      color: #00d8ff;
+    }
+
+    /* --- Sections --- */
+    section {
+      padding: 60px 20px;
+      max-width: 1000px;
+      margin: auto;
+    }
+    h2 {
+      color: #00d8ff;
+      text-align: center;
+      margin-bottom: 40px;
+    }
+
+    /* --- Cartes --- */
+    .skills, .projects {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 20px;
+    }
+    .card {
+      background-color: #1a1a1a;
+      padding: 20px;
+      border-radius: 15px;
+      width: 250px;
+      text-align: center;
+      box-shadow: 0 0 15px rgba(0,216,255,0.3);
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+    .card:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 0 25px rgba(0,216,255,0.5);
+    }
+    .card img {
+      border-radius: 10px;
+      margin-bottom: 15px;
+    }
+
+    /* --- Footer --- */
+    footer {
+      text-align: center;
+      padding: 30px 0;
+      background-color: #111;
+      color: #888;
+    }
+    footer a {
+      color: #00d8ff;
+      text-decoration: none;
+      margin: 0 10px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <img src="Logo design for NUME.png" alt="Logo NUMERIX">
+    <h1>Darren HOUNSOU</h1>
+    <p>Maintenancier Informatique | Réseau & Support Technique | Passionné de Technologie</p>
+    <a href="CV Coach Sportif Curriculum vitae Professionnel Entreprise Gris Vert Clair Simple Moderne.pdf" class="btn-cv" download>Télécharger mon CV</a>
+  </header>
+
+  <!-- Navigation -->
+  <nav>
+    <a href="#about">À propos</a>
+    <a href="#skills">Compétences</a>
+    <a href="#projects">Projets</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <!-- À propos -->
+  <section id="about">
+    <h2>À propos de moi</h2>
+    <p>Je suis un professionnel de l’informatique spécialisé dans la maintenance, le dépannage et la sécurité des systèmes et réseaux. Mon objectif est de garantir le bon fonctionnement des équipements tout en apportant un support fiable aux utilisateurs.</p>
+    <p>Mes activités incluent : maintenance matérielle et logicielle, gestion des réseaux, sécurité des données, support aux utilisateurs, optimisation des systèmes, clonage de disques, diagnostic d’activité disque, réparation de matériel complexe.</p>
+  </section>
+
+  <!-- Compétences -->
+  <section id="skills">
+    <h2>Compétences Techniques</h2>
+    <div class="skills">
+      <div class="card">Maintenance Matérielle & Logicielle</div>
+      <div class="card">Réseaux & Connectivité</div>
+      <div class="card">Sécurité & Sauvegarde</div>
+      <div class="card">Support aux Utilisateurs</div>
+      <div class="card">Optimisation & Prévention</div>
+      <div class="card">Clonage & Migration de Disques</div>
+      <div class="card">Diagnostic de performances et activité disque</div>
+      <div class="card">Réparation matériel complexe</div>
+    </div>
+  </section>
+
+  <!-- Projets -->
+  <section id="projects">
+    <h2>Projets & Réalisations</h2>
+    <div class="projects">
+      <div class="card">
+        <img src="Logo design for NUME.png" alt="Projet 1">
+        <h3>Dépannage Réseau Local</h3>
+        <p>Résolution complète d’un problème de connexion dans une PME avec diagnostic et configuration du routeur et des postes.</p>
+      </div>
+      <div class="card">
+        <img src="Logo design for NUME.png" alt="Projet 2">
+        <h3>Clonage et Optimisation PC</h3>
+        <p>Remplacement du disque dur et clonage pour un client, avec optimisation du système et sauvegarde des données.</p>
+      </div>
+      <div class="card">
+        <img src="Logo design for NUME.png" alt="Projet 3">
+        <h3>Installation & Sécurisation Système</h3>
+        <p>Configuration d’ordinateurs et serveurs pour une utilisation sécurisée et performante, avec antivirus et firewall.</p>
+      </div>
+      <div class="card">
+        <img src="Logo design for NUME.png" alt="Projet 4">
+        <h3>Réparation matériel complexe</h3>
+        <p>Reconnexion de câbles et alimentation après démontage, diagnostic et remise en service complète de PC clients.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact">
+    <h2>Contact</h2>
+    <p>Pour toute demande ou collaboration, vous pouvez me contacter via :</p>
+    <p>Email : <a href="mailto:hounsoudarrenregis@gmail.com">hounsoudarrenregis@gmail.com</a></p>
+    <p>Téléphone : +229 98 10 45 58</p>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    &copy; 2025 Darren HOUNSOU | <a href="#about">Haut de page</a>
+  </footer>
+
+</body>
+</html>
